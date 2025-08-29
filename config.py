@@ -1,0 +1,2 @@
+DATABASE="rojbin.db"
+Token=""
